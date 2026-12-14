@@ -1,0 +1,24 @@
+! SW1 - Cisco 2960-24TT (Packet Tracer)
+! VLAN 10 = STAFF, VLAN 20 = IT, Gig0/1 trunk to R1
+
+enable
+configure terminal
+hostname SW1
+vlan 10
+ name STAFF
+vlan 20
+ name IT
+interface range fa0/1 - 2
+ switchport mode access
+ switchport access vlan 10
+interface range fa0/3 - 5
+ switchport mode access
+ switchport access vlan 20
+interface g0/1
+ switchport mode trunk
+end
+write memory
+
+! Verify
+show vlan brief
+show interfaces trunk

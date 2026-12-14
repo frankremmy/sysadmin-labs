@@ -1,0 +1,21 @@
+! R1 - Cisco 2911 (Packet Tracer)
+! Router-on-a-stick: one sub-interface per VLAN, each acting as that VLAN's gateway
+! DHCP relay on VLAN 10 forwards Staff broadcasts to the DHCP server in VLAN 20
+
+enable
+configure terminal
+hostname R1
+interface g0/0
+ no shutdown
+interface g0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.0.1 255.255.255.128
+ ip helper-address 192.168.0.130
+interface g0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.0.129 255.255.255.128
+end
+write memory
+
+! Verify
+show ip interface brief
