@@ -1,0 +1,9 @@
+# ~/.ssh/config on the Mac
+# ProxyCommand routes ssh through nc, which works around a local
+# network filter (NordVPN's transparent proxy) that was dropping ssh.
+
+Host lnx01
+  HostName <LNX01-public-IP>
+  User ubuntu
+  IdentityFile ~/.ssh/oci_lab
+  ProxyCommand nc %h %p
