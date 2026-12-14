@@ -7,7 +7,7 @@ Built with free tools: Cisco Packet Tracer, Oracle Cloud (trial credit and Alway
 | # | Lab | What it covers | Status |
 |---|---|---|---|
 | 1 | [Network basics](lab01-network-basics/) | VLANs, trunking, router-on-a-stick, DHCP, DHCP relay, DNS | Done |
-| 2 | Cloud lab setup | Oracle Cloud VCN, security lists, Windows and Linux servers | Coming soon |
-| 3 | Active Directory and DNS | New forest, OUs, groups, bulk users from CSV, AD Recycle Bin | Coming soon |
-| 4 | Domain join | DNS for clients, joining a member server into the right OU | Coming soon |
+| 2 | [Cloud lab setup](lab02-oracle-setup/) | Oracle Cloud VCN, security lists, Windows and Linux servers, SSH troubleshooting | Done |
+| 3 | [Active Directory and DNS](lab03-ad-dns/) | New forest, DC health checks, OUs, groups, bulk users from CSV, AD Recycle Bin | Done |
+| 4 | [Domain join](lab04-domain-join/) | DNS for clients, joining a member server into the right OU | Join done; DHCP next |
 | 5 | Group Policy | Password policy, server baseline, LSDOU order, Enforced links | Coming soon |
