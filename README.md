@@ -13,3 +13,5 @@ Built with free tools: Cisco Packet Tracer, Oracle Cloud (trial credit and Alway
 | 5 | [Group Policy](lab05-group-policy/) | Password policy, server baseline, L-S-D-OU order, Enforced links, security filtering | Done |
 | 6 | [PowerShell and Bash automation](lab06-automation/) | Joiner, leaver and stale-account scripts for AD; Bash health check on cron | Done |
 | 7 | [Linux server administration](lab07-linux-admin/) | Patching and reboots, named sudo admin, SSH hardening, iptables on Oracle Cloud, journald | Done |
+| 9 | [RADIUS with NPS](lab09-radius-nps/) | NPS, RADIUS client, group-based network policy, radtest, reading 6272/6273 reason codes | Done |
+| 10 | [Microsoft CA (AD CS)](lab10-adcs/) | Enterprise Root CA, issuing a machine certificate, Enterprise Admins and UAC gotchas | CA done; auto-enrolment next |
