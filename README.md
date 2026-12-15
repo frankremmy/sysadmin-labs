@@ -10,4 +10,4 @@ Built with free tools: Cisco Packet Tracer, Oracle Cloud (trial credit and Alway
 | 2 | [Cloud lab setup](lab02-oracle-setup/) | Oracle Cloud VCN, security lists, Windows and Linux servers, SSH troubleshooting | Done |
 | 3 | [Active Directory and DNS](lab03-ad-dns/) | New forest, DC health checks, OUs, groups, bulk users from CSV, AD Recycle Bin | Done |
 | 4 | [Domain join](lab04-domain-join/) | DNS for clients, joining a member server into the right OU | Join done; DHCP next |
-| 5 | Group Policy | Password policy, server baseline, LSDOU order, Enforced links | Coming soon |
+| 5 | [Group Policy](lab05-group-policy/) | Password policy, server baseline, L-S-D-OU order, Enforced links, security filtering | Done |
