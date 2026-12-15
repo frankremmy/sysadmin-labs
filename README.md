@@ -4,6 +4,14 @@ Hands-on labs building a small company network from scratch: networking, Windows
 
 Built with free tools: Cisco Packet Tracer, Oracle Cloud (trial credit and Always Free tier) and open-source software.
 
+## Architecture
+
+![corp.lab lab architecture: admin Mac, Oracle Cloud servers DC01, SRV01 and LNX01, and the Packet Tracer branch network](docs/architecture.png)
+
+The cloud side is the "Malta site" in Oracle Cloud (DC01, SRV01, LNX01 on 10.10.10.0/24). The branch network is simulated in Packet Tracer. Everything is managed from my Mac over SSH and RDP, restricted to my IP.
+
+## Labs
+
 | # | Lab | What it covers | Status |
 |---|---|---|---|
 | 1 | [Network basics](lab01-network-basics/) | VLANs, trunking, router-on-a-stick, DHCP, DHCP relay, DNS | Done |
