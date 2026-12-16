@@ -1,0 +1,7 @@
+# ~/.ssh/config on the Mac
+# LNX02 has no public IP, so SSH jumps through LNX01 (which already has its own entry)
+Host lnx02
+  HostName 10.10.20.10
+  User ubuntu
+  IdentityFile ~/.ssh/oci_lab
+  ProxyJump lnx01
