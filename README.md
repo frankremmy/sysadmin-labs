@@ -24,3 +24,4 @@ The cloud side is the "Malta site" in Oracle Cloud (DC01, SRV01, LNX01 on 10.10.
 | 8 | [Monitoring with Zabbix](lab08-zabbix/) | Zabbix 8.0 server, Windows agents, triggers, alerting, noise tuning with host macros, a proxy for a remote site | Done |
 | 9 | [RADIUS with NPS](lab09-radius-nps/) | NPS, RADIUS client, group-based network policy, radtest, reading 6272/6273 reason codes | Done |
 | 10 | [Microsoft CA (AD CS)](lab10-adcs/) | Enterprise Root CA, issuing a machine certificate, Enterprise Admins and UAC gotchas | CA done; auto-enrolment next |
+| 11 | [LXD and LVM](lab11-lxd-lvm/) | LXD containers, limits, snapshots, images; container networking behind iptables; extending an LVM volume online; server deployed with Terraform | Done |
