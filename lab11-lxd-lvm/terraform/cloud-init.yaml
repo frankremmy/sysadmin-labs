@@ -1,0 +1,9 @@
+#cloud-config
+# Updates the server and installs LXD. "lxd init" and the firewall are left to do by hand.
+package_update: true
+package_upgrade: true
+package_reboot_if_required: true
+runcmd:
+  - snap install lxd --channel=6/stable || true
+  - snap refresh lxd --channel=6/stable || true
+  - usermod -aG lxd ubuntu

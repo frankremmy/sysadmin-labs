@@ -1,0 +1,72 @@
+title: LXD01 practice server
+schemaVersion: 1.1.0
+version: "1.0"
+locale: en
+
+variableGroups:
+  - title: Filled in by Resource Manager
+    visible: false
+    variables:
+      - tenancy_ocid
+      - region
+  - title: Network and access
+    variables:
+      - compartment_ocid
+      - vcn_id
+      - subnet_id
+      - private_ip
+      - ssh_public_key
+  - title: Size
+    variables:
+      - shape
+      - ocpus
+      - memory_in_gbs
+
+variables:
+  tenancy_ocid:
+    type: string
+  region:
+    type: oci:identity:region:name
+  compartment_ocid:
+    type: oci:identity:compartment:id
+    title: Compartment
+    required: true
+  vcn_id:
+    type: oci:core:vcn:id
+    title: Existing VCN
+    required: true
+    dependsOn:
+      compartmentId: ${compartment_ocid}
+  subnet_id:
+    type: oci:core:subnet:id
+    title: Public subnet (10.10.10.0/24)
+    required: true
+    dependsOn:
+      compartmentId: ${compartment_ocid}
+      vcnId: ${vcn_id}
+  private_ip:
+    type: string
+    title: Private IP (must be unused)
+    required: true
+  ssh_public_key:
+    type: string
+    title: SSH public key
+    description: Paste the contents of oci_lab.pub
+    required: true
+  shape:
+    type: enum
+    title: Shape
+    description: Try A1 first. If it is out of capacity, choose E5.
+    enum:
+      - VM.Standard.A1.Flex
+      - VM.Standard.E5.Flex
+    default: VM.Standard.A1.Flex
+    required: true
+  ocpus:
+    type: number
+    title: OCPUs
+    required: true
+  memory_in_gbs:
+    type: number
+    title: Memory (GB)
+    required: true
